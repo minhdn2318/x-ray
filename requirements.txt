@@ -3,4 +3,5 @@ torch
 torchvision
 Pillow
 numpy
-opencv-python
+python_version < 3.13
+opencv-python-headless==4.10.0.84
